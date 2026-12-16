@@ -1,0 +1,6 @@
+Total Revenue = SUM(cleaned_ecommerce_sales[Revenue])
+Total Units = SUM(cleaned_ecommerce_sales[Quantity])
+Cleaned Transactions = COUNTROWS(cleaned_ecommerce_sales)
+Complete Revenue Orders = COUNT(cleaned_ecommerce_sales[Revenue])
+Average Revenue per Complete Order = DIVIDE([Total Revenue], [Complete Revenue Orders])
+Orders Pending Revenue = CALCULATE(COUNTROWS(cleaned_ecommerce_sales), ISBLANK(cleaned_ecommerce_sales[Revenue]))

@@ -1,0 +1,20 @@
+﻿Order_ID,Order_Date,Customer_Name,City,Product,Quantity,Unit_Price,Clean_Customer_Name,Clean_City,Clean_Product,Revenue,Revenue_Status
+1001,2026-12-01,Anita,Bangalore,Laptop,2.0,45000.0,Anita,Bengaluru,Laptop,90000.0,Complete
+1002,2026-12-02,Rahul,Chennai ,Mobile,3.0,15000.0,Rahul,Chennai,Mobile,45000.0,Complete
+1003,2026-12-03, Priya ,Coimbatore,Headphones,5.0,2000.0,Priya,Coimbatore,Headphones,10000.0,Complete
+1004,2026-12-04,Karthik,BANGALORE,Mobile,2.0,15000.0,Karthik,Bengaluru,Mobile,30000.0,Complete
+1005,2026-12-05,,Chennai,Laptop,1.0,45000.0,,Chennai,Laptop,45000.0,Complete
+1006,2026-12-06,Meena,Madurai,Watch,4.0,3000.0,Meena,Madurai,Watch,12000.0,Complete
+1007,2026-12-07,Arun, Bangalore ,Headphones,3.0,2000.0,Arun,Bengaluru,Headphones,6000.0,Complete
+1008,2026-12-08,Divya,Coimbatore,Watch,2.0,3000.0,Divya,Coimbatore,Watch,6000.0,Complete
+1009,2026-12-09,Sanjay,Chennai,Laptop,1.0,45000.0,Sanjay,Chennai,Laptop,45000.0,Complete
+1010,2026-12-10,Nila,Madurai,Mobile,2.0,15000.0,Nila,Madurai,Mobile,30000.0,Complete
+1011,2026-12-11,Vijay,Bengaluru,Headphones,4.0,2000.0,Vijay,Bengaluru,Headphones,8000.0,Complete
+1012,2026-12-12,Asha,Chennai,Watch,1.0,3000.0,Asha,Chennai,Watch,3000.0,Complete
+1014,2026-12-14,Ramesh,Coimbatore,Mobile,2.0,15000.0,Ramesh,Coimbatore,Mobile,30000.0,Complete
+1015,2026-12-15,Lakshmi,Madurai,Laptop,1.0,45000.0,Lakshmi,Madurai,Laptop,45000.0,Complete
+1016,2026-12-16,Gopi,Chennai,Headphones,,2000.0,Gopi,Chennai,Headphones,,Pending input
+1017,2026-12-17,Sowmya,Bangalore,Watch,2.0,3000.0,Sowmya,Bengaluru,Watch,6000.0,Complete
+1018,2026-12-18,Hari,Coimbatore,Mobile,1.0,,Hari,Coimbatore,Mobile,,Pending input
+1019,2026-12-19,Keerthi,Chennai,mobile,2.0,15000.0,Keerthi,Chennai,Mobile,30000.0,Complete
+1020,2026-12-20,Manoj,Madurai,Laptop,1.0,45000.0,Manoj,Madurai,Laptop,45000.0,Complete

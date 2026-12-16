@@ -1,0 +1,21 @@
+﻿Order_ID,Order_Date,Customer_Name,City,Product,Quantity,Unit_Price
+1001,2026-12-01,Anita,Bangalore,Laptop,2.0,45000.0
+1002,02/12/2026,Rahul,Chennai ,Mobile,3.0,15000.0
+1003,2026/12/03, Priya ,Coimbatore,Headphones,5.0,2000.0
+1004,04-Dec-2026,Karthik,BANGALORE,Mobile,2.0,15000.0
+1005,2026-12-05,,Chennai,Laptop,1.0,45000.0
+1006,06/12/2026,Meena,Madurai,Watch,4.0,3000.0
+1007,2026-12-07,Arun, Bangalore ,Headphones,3.0,2000.0
+1008,08-Dec-2026,Divya,Coimbatore,Watch,2.0,3000.0
+1009,2026-12-09,Sanjay,Chennai,Laptop,1.0,45000.0
+1010,10/12/2026,Nila,Madurai,Mobile,2.0,15000.0
+1011,2026-12-11,Vijay,Bengaluru,Headphones,4.0,2000.0
+1012,12-Dec-2026,Asha,Chennai,Watch,1.0,3000.0
+1005,2026-12-05,,Chennai,Laptop,1.0,45000.0
+1014,2026-12-14,Ramesh,Coimbatore,Mobile,2.0,15000.0
+1015,15/12/2026,Lakshmi,Madurai,Laptop,1.0,45000.0
+1016,2026-12-16,Gopi,Chennai,Headphones,,2000.0
+1017,17-Dec-2026,Sowmya,Bangalore,Watch,2.0,3000.0
+1018,2026-12-18,Hari,Coimbatore,Mobile,1.0,
+1019,19/12/2026,Keerthi,Chennai,mobile,2.0,15000.0
+1020,2026-12-20,Manoj,Madurai,Laptop,1.0,45000.0

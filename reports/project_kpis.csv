@@ -1,0 +1,8 @@
+Metric,Value
+Raw source rows,20.0
+Cleaned transactions,19.0
+Complete revenue orders,17.0
+Total units,39.0
+Total revenue (INR),486000.0
+Average revenue per complete order (INR),28588.235294117647
+Exact duplicate rows removed,1.0
